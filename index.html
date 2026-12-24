@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabriel Barauna · Desenvolvedor full stack</title>
+  <meta name="description" content="Portfólio de Gabriel Barauna, desenvolvedor full stack de Irecê, Bahia. Sistemas completos para a gestão pública com Java, Spring Boot, Next.js e PostgreSQL." />
+  <meta name="theme-color" content="#14507f" />
+  <meta property="og:title" content="Gabriel Barauna · Desenvolvedor full stack" />
+  <meta property="og:description" content="Sistemas completos para a gestão pública, do banco de dados à tela." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="./fonts/monocraft-bold.woff2" as="font" type="font/woff2" crossorigin />
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" crossorigin src="./assets/index-DeLIsvRB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cutqyk0X.css">
+</head>
+<body>
+  <a class="pular" href="#sistemas">Ir para os sistemas</a>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">Barauna</a>
+    <nav aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#sistemas">Sistemas</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#processo">Processo</a>
+      <a href="#outros">Outros</a>
+      <a href="#certificados">Formação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ceu" id="inicio">
+      <div class="ceu-noite" aria-hidden="true"></div>
+      <canvas id="ilha" aria-label="Ilha 3D em blocos com casinhas coloridas, mandacarus e bandeirinhas. Clique para quebrar ou colocar blocos, arraste para girar." role="img"></canvas>
+      <div class="ceu-texto">
+        <h1 aria-label="Gabriel Barauna"><span class="cai">Gabriel</span><span class="cai">Barauna</span></h1>
+        <p class="lead">Desenvolvedor full stack em Irecê, Bahia, com foco em backend Java. Construo sistemas completos para a gestão pública, do banco de dados à tela.</p>
+        <div class="acoes">
+          <a class="bloco bloco-ouro" href="#sistemas">Ver os sistemas</a>
+          <a class="bloco" href="#contato">Falar comigo</a>
+        </div>
+      </div>
+      <div class="controles" role="group" aria-label="Controles da ilha">
+        <button data-f="quebrar" aria-pressed="true">Remover</button>
+        <button data-f="amarelo" aria-pressed="false">Construir</button>
+        <button id="hora" aria-pressed="false">Noite</button>
+        <button id="refazer">Refazer</button>
+      </div>
+    </section>
+
+    <section class="terra" id="sobre">
+      <canvas class="borda" aria-hidden="true"></canvas>
+      <div class="caixa sobre">
+        <h2>Do banco de dados à tela</h2>
+        <div class="sobre-texto">
+          <p>Estudo Análise e Desenvolvimento de Sistemas no Instituto Federal da Bahia e trabalho no projeto Cidades Inteligentes, onde desenvolvo os sistemas. São duas APIs em Java e seis interfaces web que apoiam o trabalho de equipes e prefeituras.</p>
+          <p>Cuido do caminho todo: modelagem dos dados, regras de negócio, segurança, testes, tela e deploy. O que mais gosto é pegar um processo que vive em papel e planilha e transformar em algo que a pessoa consegue usar sem manual.</p>
+        </div>
+        <dl class="numeros">
+          <div><dt>commits nesses sistemas em 2026</dt><dd data-conta="1854">1.854</dd></div>
+          <div><dt>classes Java nas duas APIs</dt><dd data-conta="993">993</dd></div>
+          <div><dt>arquivos de teste no backend</dt><dd data-conta="198">198</dd></div>
+          <div><dt>interfaces web</dt><dd data-conta="6">6</dd></div>
+        </dl>
+      </div>
+      <div class="caixa experiencia" id="experiencia">
+        <h2>Quem programa também vai a campo</h2>
+        <p class="intro">Trabalho no projeto Cidades Inteligentes desde 2025, em três frentes que continuam até hoje.</p>
+        <ol class="cargos">
+          <li>
+            <p class="desde">desde fevereiro de 2025</p>
+            <div><h3>Analista de processos</h3><p class="regime">Estágio, presencial</p></div>
+            <p>Análise de processos e gestão de equipes. Foi por aqui que entrei no projeto.</p>
+          </li>
+          <li>
+            <p class="desde">desde fevereiro de 2026</p>
+            <div><h3>Desenvolvedor full stack</h3><p class="regime">Meio período, híbrido</p></div>
+            <p>Criei a plataforma de mapeamento de processos e o sistema de gestão do projeto, com Next.js e Spring Boot. Modelei os bancos e fiz o editor de fluxogramas, os mapas interativos, os painéis e a exportação de documentos em lote.</p>
+          </li>
+          <li>
+            <p class="desde">desde maio de 2026</p>
+            <div><h3>Analista multiterritorial de implantação do SEI</h3><p class="regime">Meio período, híbrido</p></div>
+            <p>Apoio municípios da Bahia na chegada do Sistema Eletrônico de Informações: mapeio fluxos e documentos, treino as equipes e acompanho a implantação.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="pedra" id="sistemas">
+      <canvas class="borda" aria-hidden="true"></canvas>
+      <div class="caixa">
+        <h2>Sistemas completos</h2>
+        <p class="intro">Backend, banco, interface e deploy. As cenas abaixo são ilustrações, porque os sistemas guardam dados reais de trabalho.</p>
+
+        <article class="sistema grande">
+          <div class="visor"><canvas data-cena="conectasei" role="img" aria-label="Ilustração: um processo passa por quatro secretarias e cada etapa é concluída"></canvas></div>
+          <div class="ficha">
+            <h3>ConectaSEI</h3>
+            <p>Plataforma para prefeituras mapearem, padronizarem e publicarem seus processos administrativos antes de implantar o SEI.</p>
+            <ul>
+              <li>Etapas, responsáveis, documentos e diagrama BPMN de cada processo</li>
+              <li>Importação e exportação de planilhas, com comparação do que mudou</li>
+              <li>Portal público de acompanhamento, sem login</li>
+              <li>Sugestão de descrições e fluxos com IA</li>
+            </ul>
+            <details><summary>Uma decisão técnica</summary><p>Importar planilha em lote pode sobrescrever trabalho recente. Por isso o sistema compara o arquivo com o que já existe e mostra as diferenças.</p></details>
+            <p class="pilha">Java 21, Spring Boot, PostgreSQL, Flyway, Redis, Next.js, React, TypeScript, Docker</p>
+          </div>
+        </article>
+
+        <article class="sistema grande inverso">
+          <div class="visor"><canvas data-cena="gestao" role="img" aria-label="Ilustração: registros da equipe chegam ao servidor e viram gráfico e relatório"></canvas></div>
+          <div class="ficha">
+            <h3>Gestão de Projeto</h3>
+            <p>Sistema que organiza polos, equipes e atividades de campo, e transforma o diário de cada pessoa no relatório do mês. É também o tema do meu TCC.</p>
+            <ul>
+              <li>Diário de atividades, com relatório mensal e fluxo de assinatura</li>
+              <li>Kanban com sprints semanais e cronograma de implantação</li>
+              <li>Indicadores e exportação em DOCX e XLSX, com resumos por IA</li>
+              <li>Integração por webhook com o ConectaSEI</li>
+            </ul>
+            <details><summary>Uma decisão técnica</summary><p>Os módulos não se ligam direto no banco: guardam só o identificador, e o serviço busca o resto. Exige um pouco mais de código, mas evita consultas escondidas e mantém cada parte independente.</p></details>
+            <p class="pilha">Java 21, Spring Boot, PostgreSQL, Flyway, WebSocket, Apache POI, Next.js, React, TypeScript</p>
+          </div>
+        </article>
+
+        <div class="par">
+          <article class="sistema">
+            <div class="visor"><canvas data-cena="capacitacao" role="img" aria-label="Ilustração: turma confirma presença por QR code e recebe certificado"></canvas></div>
+            <div class="ficha">
+              <h3>Capacitações</h3>
+              <p>Agenda de cursos com turmas, inscrição por link público, presença por QR code e certificado com código de validação.</p>
+              <p class="pilha">Java, Spring Boot, PostgreSQL, Next.js, React, TypeScript</p>
+            </div>
+          </article>
+          <article class="sistema">
+            <div class="visor"><canvas data-cena="laboratorio" role="img" aria-label="Ilustração: escritório visto de cima com avatares andando entre as salas"></canvas></div>
+            <div class="ficha">
+              <h3>Laboratório Virtual</h3>
+              <p>Escritório online em que a equipe circula com avatares e se encontra em tempo real, com mapa e rota calculada até cada sala.</p>
+              <p class="pilha">Java, Spring Boot, WebSocket, Next.js, React, TypeScript</p>
+            </div>
+          </article>
+          <article class="sistema">
+            <div class="visor"><canvas data-cena="validacao" role="img" aria-label="Ilustração: documentos numa esteira recebem carimbo de parecer"></canvas></div>
+            <div class="ficha">
+              <h3>Validação Institucional</h3>
+              <p>Painel para analisar unidades enviadas para parecer, com cargos configuráveis, versões e trilha de auditoria.</p>
+              <p class="pilha">Java, Spring Boot, PostgreSQL, Next.js, React, TypeScript</p>
+            </div>
+          </article>
+          <article class="sistema">
+            <div class="visor"><canvas data-cena="bi" role="img" aria-label="Ilustração: painel com linha do tempo e barras de indicadores"></canvas></div>
+            <div class="ficha">
+              <h3>Painel BI</h3>
+              <p>Protótipo de painel para acompanhar tramitação, uso e gargalos de processos. Hoje roda com dados simulados.</p>
+              <p class="pilha">Next.js, React, TypeScript, Tailwind CSS</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fundo" id="trajetoria">
+      <canvas class="borda" aria-hidden="true"></canvas>
+      <div class="caixa">
+        <h2>De abril a dezembro</h2>
+        <p class="intro">Cada quadrado é um dia de 2026, mais claro conforme o número de commits. Foram 178 dias de trabalho nesses sistemas.</p>
+        <div class="calendario">
+          <div class="meses" aria-hidden="true"></div>
+          <div class="dias" role="img" aria-label="Calendário de atividade de abril a dezembro de 2026: 1.854 commits em 178 dias, com pico em agosto"></div>
+          <p class="dica" aria-hidden="true"></p>
+        </div>
+        <ol class="marcos"></ol>
+      </div>
+
+      <div class="caixa processo" id="processo">
+        <h2>Como eu construo</h2>
+        <p class="intro">As cinco partes de um sistema completo, da tela à entrega.</p>
+        <div class="maquina">
+          <div class="trilho" role="tablist" aria-label="Camadas da arquitetura">
+            <button role="tab" data-parte="tela" aria-selected="true" id="aba-tela" aria-controls="parte">Tela</button>
+            <button role="tab" data-parte="seguranca" aria-selected="false" tabindex="-1" id="aba-seguranca" aria-controls="parte">Segurança</button>
+            <button role="tab" data-parte="api" aria-selected="false" tabindex="-1" id="aba-api" aria-controls="parte">API</button>
+            <button role="tab" data-parte="banco" aria-selected="false" tabindex="-1" id="aba-banco" aria-controls="parte">Banco</button>
+            <button role="tab" data-parte="entrega" aria-selected="false" tabindex="-1" id="aba-entrega" aria-controls="parte">Entrega</button>
+          </div>
+          <div class="parte" id="parte" role="tabpanel" aria-labelledby="aba-tela">
+            <h3></h3><p></p><ul></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="caixa outros" id="outros">
+        <h2>Outros projetos</h2>
+        <p class="intro">Trabalhos pessoais e de estudo. Escolha uma linguagem para destacar onde usei.</p>
+        <div class="filtro" role="group" aria-label="Destacar por linguagem">
+          <button data-l="ts" aria-pressed="false" style="flex:4">TypeScript</button><button data-l="java" aria-pressed="false" style="flex:3">Java</button><button data-l="py" aria-pressed="false" style="flex:2">Python</button><button data-l="js" aria-pressed="false" style="flex:1.4">JavaScript</button>
+        </div>
+        <ul class="lista">
+          <li data-ls="java"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 5 5v1a4 4 0 0 1-7 2.6H9A4 4 0 0 1 2 14v-1a5 5 0 0 1 5-5ZM7 11v4M5 13h4M16 12h.01M18 14h.01"/></svg><h3>Plugins e mods de jogo</h3><p><b data-l="java">Java</b></p></li>
+          <li data-ls="java ts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18M9 9v10"/></svg><h3>Addon com painel web</h3><p><b data-l="java">Java</b><b data-l="ts">TypeScript</b></p></li>
+          <li data-ls="ts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></svg><h3>Simulador de gestão no navegador</h3><p><b data-l="ts">TypeScript</b></p></li>
+          <li data-ls="ts js"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><h3>Estúdio 3D no navegador</h3><p><b data-l="ts">TypeScript</b><b data-l="js">JavaScript</b></p></li>
+          <li data-ls="ts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h4"/></svg><h3>Agenda pessoal com IA</h3><p><b data-l="ts">TypeScript</b></p></li>
+          <li data-ls="py"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V6a1.5 1.5 0 0 1 3 0v5V4.500a1.5 1.5 0 0 1 3 0V11V6a1.5 1.5 0 0 1 3 0v8a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-3l-2-4a1.500 1.500 0 0 1 2.600-1.500z"/></svg><h3>Controle do computador por gestos</h3><p><b data-l="py">Python</b></p></li>
+          <li data-ls="py"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="19" r="2.500"/><circle cx="19" cy="19" r="2.500"/><path d="M12 7.500V13M12 13l-5.500 4M12 13l5.500 4"/></svg><h3>Projeto de redes</h3><p><b data-l="py">Python</b></p></li>
+          <li data-ls="java"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM3 8l2-4h14l2 4M10 12h4"/></svg><h3>Controle de estoque</h3><p><b data-l="java">Java</b></p></li>
+        </ul>
+      </div>
+
+      <div class="caixa conquistas" id="certificados">
+        <h2>Formação e certificados</h2>
+        <p class="intro">Análise e Desenvolvimento de Sistemas no Instituto Federal da Bahia, com TCC sobre gestão de relatórios. Em paralelo, estes cursos e eventos de 2026.</p>
+        <ol class="certs">
+          <li><h3>Semana de Ciência e Tecnologia do Território de Irecê</h3><p>16ª edição</p><b>32 h</b></li>
+          <li><h3>AI-900: Fundamentos de IA no Azure</h3><p>Fundação Bradesco e Microsoft</p><b>16 h</b></li>
+          <li><h3>Administrando Banco de Dados</h3><p>Fundação Bradesco</p><b>15 h</b></li>
+          <li><h3>Fundamentos da IA Moderna: Machine Learning, LLMs e Agentes</h3><p>DIO</p><b>2 h</b></li>
+          <li><h3>Estudos e Carreira com IA: Chatbots, Copilotos e Agentes</h3><p>DIO</p><b>2 h</b></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="rocha" id="contato">
+      <canvas class="borda" aria-hidden="true"></canvas>
+      <div class="caixa fim">
+        <h2>Vamos conversar</h2>
+        <p class="intro">Tem um sistema para tirar do papel ou uma vaga em que eu possa ajudar? Me escreva.</p>
+        <div class="acoes" id="links"></div>
+        <p class="rodape">Gabriel Barauna de Souza, Irecê, Bahia. <a href="#inicio">Voltar ao topo</a></p>
+      </div>
+    </section>
+  </main>
+  <noscript><style>.sistema .visor{display:none}</style></noscript>
+</body>
+</html>
